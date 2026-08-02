@@ -1,0 +1,7 @@
+{
+  "otx_input": "..\\otx_fetcher\\initial_output\\otx_pulses.jsonl",
+  "mitre_input": "..\\mitre\\output\\mitre_attacks.json",
+  "output_file": "otx_enriched",
+  "min_alias_len": 3,
+  "min_name_len": 4
+}
